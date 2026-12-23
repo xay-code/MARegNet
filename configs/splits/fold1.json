@@ -1,0 +1,50 @@
+{
+  "seed": 42,
+  "fold": 1,
+  "train_patients": [
+    "Pancreas-CT-CB_010",
+    "Pancreas-CT-CB_004",
+    "Pancreas-CT-CB_011",
+    "Pancreas-CT-CB_037",
+    "Pancreas-CT-CB_026",
+    "Pancreas-CT-CB_025",
+    "Pancreas-CT-CB_031",
+    "Pancreas-CT-CB_012",
+    "Pancreas-CT-CB_020",
+    "Pancreas-CT-CB_017",
+    "Pancreas-CT-CB_040",
+    "Pancreas-CT-CB_034",
+    "Pancreas-CT-CB_003",
+    "Pancreas-CT-CB_001",
+    "Pancreas-CT-CB_039",
+    "Pancreas-CT-CB_028",
+    "Pancreas-CT-CB_006",
+    "Pancreas-CT-CB_007",
+    "Pancreas-CT-CB_009",
+    "Pancreas-CT-CB_015",
+    "Pancreas-CT-CB_016",
+    "Pancreas-CT-CB_018",
+    "Pancreas-CT-CB_002",
+    "Pancreas-CT-CB_008"
+  ],
+  "val_patients": [
+    "Pancreas-CT-CB_036",
+    "Pancreas-CT-CB_027",
+    "Pancreas-CT-CB_014",
+    "Pancreas-CT-CB_023",
+    "Pancreas-CT-CB_021",
+    "Pancreas-CT-CB_032",
+    "Pancreas-CT-CB_038",
+    "Pancreas-CT-CB_030"
+  ],
+  "test_patients": [
+    "Pancreas-CT-CB_005",
+    "Pancreas-CT-CB_033",
+    "Pancreas-CT-CB_022",
+    "Pancreas-CT-CB_029",
+    "Pancreas-CT-CB_024",
+    "Pancreas-CT-CB_019",
+    "Pancreas-CT-CB_013",
+    "Pancreas-CT-CB_035"
+  ]
+}
